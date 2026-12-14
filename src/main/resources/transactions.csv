@@ -1,0 +1,9 @@
+id,date,amount,category,description
+1,2026-11-01,20000,Salary,Monthly salary
+2,2026-11-02,-600,Food,Groceries
+3,2026-11-03,-3500,Housing,Rent
+4,2026-11-05,-250,Transport,Bus ticket
+5,2026-11-09,-400,Food,"Lunch, dinner"
+6,2026-12-01,2500,Other,Additional income
+7,2026-12-02,-750,Food,Groceries
+8,2026-12-03,-1200,Shopping,Clothes
